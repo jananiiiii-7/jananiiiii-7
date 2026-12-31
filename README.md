@@ -27,11 +27,7 @@
 
 ---
 
-## About
-
-I'm a Computer Science Engineering student interested in software development, artificial intelligence and the systems behind modern technology.
-
-I enjoy understanding how things work beneath the surface, experimenting with different approaches and building technical solutions to real problems.
+Hi, I'm Janani Sree D, an aspiring Software developer from India.
 
 **Currently exploring**
 
@@ -56,9 +52,3 @@ I enjoy understanding how things work beneath the surface, experimenting with di
 <br/>
 
 ---
-
-<div align="center">
-
-<sub>JANANI SREE D · 2026</sub>
-
-</div>
