@@ -52,3 +52,27 @@ Hi, I'm Janani Sree D, an aspiring Software developer from India.
 <br/>
 
 ---
+
+## Certifications
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/9ff7ec31-208f-4e58-92e9-4809e75af725/public_url">
+  <img src="https://images.credly.com/size/120x120/images/your-aws-badge.png"
+       width="120"
+       alt="AWS Academy Graduate - Cloud Foundations"/>
+</a>
+
+<a href="https://www.credly.com/badges/a762ae8d-1e63-466b-b191-09a38ba36c08">
+  <img src="https://images.credly.com/size/120x120/images/your-networking-badge.png"
+       width="120"
+       alt="Networking Basics"/>
+</a>
+
+<a href="https://www.credly.com/badges/fe7d28c8-cf5a-445d-9259-a2c53e5f8b35">
+  <img src="https://images.credly.com/size/120x120/images/your-networking-devices-badge.png"
+       width="120"
+       alt="Networking Devices and Initial Configuration"/>
+</a>
+
+</div>
