@@ -11,7 +11,7 @@
 
 # JANANI SREE D
 
-**Computer Science Engineering**
+**CSE Student**
 
 <br/>
 
